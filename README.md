@@ -1,6 +1,8 @@
 # PlotteRXY
 A machine designed to be your second plotter after an AxiDraw or vintage plotter.
 
+![PlotteRXY render](Hardware/Images/Renders/Standard_Overview.jpg)
+
 # Why?
 I really enjoyed the flexibility of my AxiDraw, and the speed of my Roland DPX-2200. I wanted something of a halfway house, with the pen flexibility of the AxiDraw and the speed and size of the Roland.
 
@@ -29,6 +31,22 @@ There is a build guide in the hardware folder as well as source files in Solidcr
 The firmware folder contains the machine configuration for use with FluidNC.
 
 The software folder contains a configuration file for use with vpype and vpype-gcode.
+
+# Renders
+
+Rendered from the SolidCraft assemblies in `Hardware/Source`, with black extrusion and matte black printed parts.
+
+Standard (two stepper) build:
+
+![Standard build from above](Hardware/Images/Renders/Standard_Above.jpg)
+![Pen lift and gantry](Hardware/Images/Renders/Standard_PenLift.jpg)
+![Drive corner with the cover removed](Hardware/Images/Renders/Standard_Drive_CoverRemoved.jpg)
+
+4WD (four stepper) build:
+
+![4WD build](Hardware/Images/Renders/4WD_Overview.jpg)
+![4WD build from above](Hardware/Images/Renders/4WD_Above.jpg)
+![4WD motor corner](Hardware/Images/Renders/4WD_Drive.jpg)
 
 # Donate
 
